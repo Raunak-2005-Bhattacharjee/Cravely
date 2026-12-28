@@ -44,7 +44,7 @@ export function Icon({ name, size = 20 }) {
 export function Logo() {
   return (
     <a className="wordmark" href="/">
-      Twiggy <em>Genie</em>
+      Cravely <em>Genie</em>
     </a>
   );
 }

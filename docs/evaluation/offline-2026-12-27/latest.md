@@ -1,4 +1,4 @@
-# Twiggy Genie Evaluation Report
+# Cravely Genie Evaluation Report
 
 - **Generated:** 2026-12-27T07:24:39.185335+00:00
 - **Attempted:** 40

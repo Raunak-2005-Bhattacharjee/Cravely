@@ -1,4 +1,4 @@
-# Twiggy Genie architecture
+# Cravely Genie architecture
 
 [Live app](https://client-opal-one-38.vercel.app) · [Setup and deployment](README.md#run-locally) · [Live Groq report](docs/evaluation/live-groq-detailed-report.md) · [Verification](README.md#verify-the-build)
 

@@ -70,7 +70,7 @@ function Workspace() {
     const route = profile ? "/chat" : "/" + mode;
     if (path !== route) history.replaceState(null, "", route + location.search + location.hash);
     document.title =
-      (profile ? "Chat" : mode === "signup" ? "Sign up" : "Log in") + " · Twiggy Genie";
+      (profile ? "Chat" : mode === "signup" ? "Sign up" : "Log in") + " · Cravely Genie";
   }, [loading, profile, path, mode]);
   if (loading)
     return (

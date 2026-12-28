@@ -188,7 +188,7 @@ async def run_suite(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run Twiggy Genie end-to-end evaluation")
+    parser = argparse.ArgumentParser(description="Run Cravely Genie end-to-end evaluation")
     parser.add_argument("--base-url", default="http://localhost:3000")
     parser.add_argument(
         "--intents",

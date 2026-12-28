@@ -51,7 +51,7 @@ def render_markdown_report(summary: dict[str, Any]) -> str:
     m = summary["metrics"]
     c = summary["counts"]
     lines = [
-        "# Twiggy Genie Evaluation Report",
+        "# Cravely Genie Evaluation Report",
         "",
         f"- **Generated:** {summary['generated_at']}",
         f"- **Attempted:** {c['attempted']}",

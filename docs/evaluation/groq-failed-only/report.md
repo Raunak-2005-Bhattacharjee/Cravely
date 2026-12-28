@@ -1,4 +1,4 @@
-# Twiggy Genie | Live Groq failure retest
+# Cravely Genie | Live Groq failure retest
 
 26 December 2026 · Local evaluation · [Nine-case results](latest.json) · [Case 36 retry](case36-retry/latest.json) · [Original run](../groq-final/latest.json)
 

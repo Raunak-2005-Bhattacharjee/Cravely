@@ -1,4 +1,4 @@
-# Twiggy Genie coding agent instructions
+# Cravely Genie coding agent instructions
 
 Read `plan.md` and inspect the repository before editing. Follow the build sequence there. Deliver a deployed commerce API, remote MCP server and streaming Genie client. Keep the later-feature backlog separate until the core passes its acceptance checks.
 

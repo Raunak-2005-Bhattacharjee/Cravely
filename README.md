@@ -1,8 +1,8 @@
-# Twiggy Genie
+# Cravely Genie
 
 **[Open the live app](https://client-opal-one-38.vercel.app) · [API readiness](https://twiggy-genie-vdsi.onrender.com/health) · [Live Groq report](docs/evaluation/live-groq-detailed-report.md) · [Architecture and diagrams](ARCHITECTURE.md)**
 
-Twiggy Genie is a food-ordering simulator. Ask for a meal in English or Hinglish, compare dishes that fit your profile, edit the cart by conversation and approve a priced order. The same commerce operations are available to an authenticated MCP client. No payment is collected and no courier is dispatched.
+Cravely Genie is a food-ordering simulator. Ask for a meal in English or Hinglish, compare dishes that fit your profile, edit the cart by conversation and approve a priced order. The same commerce operations are available to an authenticated MCP client. No payment is collected and no courier is dispatched.
 
 **At a glance** · 6 cities · 120 restaurants · 3,000 dishes · 15 MCP tools
 
@@ -20,7 +20,7 @@ Twiggy Genie is a food-ordering simulator. Ask for a meal in English or Hinglish
 
 ## Try the demo
 
-Open [Twiggy Genie](https://client-opal-one-38.vercel.app) in a private window. Sign up with a test account, choose Bengaluru, vegetarian, no exclusions and a ₹1,800 budget. Use a sample delivery address. The simulator persists test accounts and orders.
+Open [Cravely Genie](https://client-opal-one-38.vercel.app) in a private window. Sign up with a test account, choose Bengaluru, vegetarian, no exclusions and a ₹1,800 budget. Use a sample delivery address. The simulator persists test accounts and orders.
 
 | Send or do | Expected behavior |
 | --- | --- |
@@ -188,7 +188,7 @@ Inspect `latest.json` for the per-case evidence and `latest.md` for the summary.
 
 | Surface | Address | Verification on 27 December 2026 |
 | --- | --- | --- |
-| Vercel web app | [Open Twiggy Genie](https://client-opal-one-38.vercel.app) | Served the Twiggy Genie HTML shell |
+| Vercel web app | [Open Cravely Genie](https://client-opal-one-38.vercel.app) | Served the Cravely Genie HTML shell |
 | Render API | [Liveness](https://twiggy-genie-vdsi.onrender.com/live) · [Readiness](https://twiggy-genie-vdsi.onrender.com/health) | Returned `status=ok` and `database=connected` |
 | MCP | `https://twiggy-genie-vdsi.onrender.com/mcp` | Direct authenticated endpoint on the API host |
 

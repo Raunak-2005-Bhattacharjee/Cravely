@@ -90,7 +90,7 @@ export function AuthPanel({ mode }) {
             <Icon name="arrow" />
           </button>
           <p className="switch">
-            {signup ? "Already a member? " : "New to Twiggy? "}
+            {signup ? "Already a member? " : "New to Cravely? "}
             <a href={(signup ? "/login" : "/signup") + location.search + location.hash}>
               {signup ? "Log in" : "Sign up"}
             </a>

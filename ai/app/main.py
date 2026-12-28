@@ -34,7 +34,7 @@ class GenerateRequest(BaseModel):
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
-    app = FastAPI(title="Twiggy Genie AI Worker", version="1.0.0")
+    app = FastAPI(title="Cravely Genie AI Worker", version="1.0.0")
     cfg = settings or Settings()
     app.include_router(voice_routes(cfg))
 

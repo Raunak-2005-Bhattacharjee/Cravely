@@ -11,7 +11,7 @@ import { outputs } from "./schemas/outputs.js";
  * @param {{ user: object, channel: "mcp" | "genie", requestId: string, settings: object }} context
  */
 export function createMcpServer({ user, channel, requestId, settings }) {
-  const server = new McpServer({ name: "twiggy-genie", version: "1.0.0" });
+  const server = new McpServer({ name: "cravely-genie", version: "1.0.0" });
   const wrap = createToolWrapper(requestId);
   const context = { user, channel, settings, wrap };
 

@@ -1,4 +1,4 @@
-# Twiggy Genie · Phase 0 contract v1
+# Cravely Genie · Phase 0 contract v1
 
 Reviewed against the [signed-in AI Engineer Build brief](https://indiaaiopen.acciojob.com/aiopen/), the submission form, plan.md §§2–9 and agent.md. This is a design and configuration gate. Live features need independent evidence.
 

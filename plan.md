@@ -1,4 +1,4 @@
-# Twiggy Genie | Architecture and release plan
+# Cravely Genie | Architecture and release plan
 
 **Status — design review only.** No implementation, deployment, benchmark or production certification is claimed. This plan supersedes earlier design choices where they conflict. The target is a production-quality implementation of the brief’s simulated ordering service. Real payments, kitchen acceptance and delivery dispatch are outside this contract.
 

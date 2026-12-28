@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-Runs the existing live Groq evaluation harness against a running Twiggy API.
+Runs the existing live Groq evaluation harness against a running Cravely API.
 .DESCRIPTION
 Requires uv, the seeded API and the Groq-enabled AI worker. Live calls consume
 provider quota. Each mode writes its report to a separate results directory.

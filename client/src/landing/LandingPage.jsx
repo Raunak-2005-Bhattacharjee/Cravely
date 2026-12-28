@@ -182,7 +182,7 @@ export function LandingPage() {
         </p>
       </section>
       <footer>
-        <span>© Twiggy Genie</span>
+        <span>© Cravely Genie</span>
         <a href="#menu">Explore</a>
         <a href="#how">How it works</a>
         <a href="/chat">Ask Genie</a>

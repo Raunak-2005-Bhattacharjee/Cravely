@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { meals, Plate } from "./Plate.jsx";
 
-const brand = "Twiggy.";
+const brand = "Cravely.";
 const mealAt = (position) => meals[((position % meals.length) + meals.length) % meals.length];
 
 function Chevron({ back }) {
@@ -87,7 +87,7 @@ export function Hero() {
     >
       <header>
         <a className="brand" href="#home">
-          Twiggy <em>Genie</em>
+          Cravely <em>Genie</em>
         </a>
         <nav aria-label="Main">
           <a href="#menu">Explore</a>
